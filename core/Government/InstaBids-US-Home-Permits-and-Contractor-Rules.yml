@@ -1,0 +1,35 @@
+---
+title: US Home-Project Permits, Contractor Deposit Limits, and Sizing Calculators
+homepage: https://instabids.ai/us/data
+category: Government
+description: Normalized US public-record housing dataset collection covering 1,227 local building permit offices, 51-jurisdiction state contractor deposit caps, mechanics lien statutes, homeowner rights rules, home component lifespans, and 165 engineering sizing calculator formulas compiled from official federal and state sources.
+version: 1.0.0
+keywords: United States housing, building permits, contractor deposit limits, mechanics lien, home improvement, sizing calculators, public records, municipal codes, open data
+temporal: 2026
+spatial: United States
+access_level: public
+data_quality: true
+data_dictionary: https://github.com/instabids/home-calculators
+language: en
+license: CC BY 4.0
+publisher:
+  - name: InstaBids
+    web: https://instabids.ai
+organization:
+  - name: InstaBids
+    web: https://instabids.ai
+issued_time: 2026-12-26
+sources:
+  - name: Open Data Catalog Index (JSON)
+    access_url: https://instabids.ai/us/data-index.json
+  - name: Open Data MCP & Feed Catalog (JSON)
+    access_url: https://instabids.ai/us/data/mcp.json
+  - name: Contractor Deposit Limits by State (CSV)
+    access_url: https://instabids.ai/us/contractor-deposit-limits/data.csv
+  - name: Home Project Sizing Calculators (CSV)
+    access_url: https://instabids.ai/us/calculators/data.csv
+references:
+  - title: MIT SDK & Documentation Repository
+    reference: https://github.com/instabids/home-calculators
+  - title: Interactive Calculator Hub
+    reference: https://instabids.ai/us/calculators
